@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>GETTINGHOTTER2027 · Life Hub</title>
+<style>
+  :root {
+    --canvas: #FBF8F4;
+    --ink: #111111;
+    --paper: #fffcf8;
+    --line: #dfd1c6;
+    --muted: #65574e;
+    --accent: #832644;
+    --follow-up: #235968;
+    --sunset: linear-gradient(135deg, #FFD56B, #FF7E5F 52%, #FF5263);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: var(--canvas); font: 1rem/1.5 "Albert Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { width: min(100% - 2rem, 78rem); margin-inline: auto; }
+  header { background: var(--sunset); border-radius: 1.8rem; padding: clamp(1.3rem, 5vw, 4rem); margin-block: 1rem 1.25rem; }
+  .eyebrow { margin: 0; font-size: .78rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  h1 { font-size: clamp(1.8rem, 7.2vw, 6rem); letter-spacing: -.075em; line-height: 1; margin: .32em 0 .23em; overflow-wrap: anywhere; }
+  .lede { max-width: 43ch; font-size: clamp(.98rem, 2vw, 1.27rem); margin: 0; }
+  .stamp { display: inline-block; border: 1px solid #1115; border-radius: 2rem; background: #fff8; padding: .25rem .7rem; margin: 1.15rem 0 0; font-size: .8rem; font-weight: 700; }
+  .blank-hub header { padding-block: 1.35rem; }
+  .blank-hub h1 { font-size: clamp(1.8rem, 7.2vw, 4.5rem); }
+  .blank-hub .stamp { margin-top: .7rem; }
+  .toolbar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; margin: 0 0 .5rem; }
+  .toolbar p { margin: 0; }
+  .count { color: var(--muted); font-size: .85rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; }
+  button { font: inherit; }
+  .filter { color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 2rem; padding: .43rem .78rem; min-height: 2.75rem; font-size: .86rem; font-weight: 700; cursor: pointer; }
+  .filter[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .filter:hover:not([aria-pressed="true"]) { background: #ffeadc; }
+  .filter:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  [hidden] { display: none !important; }
+  .rooms, .vision-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19.5rem), 1fr)); gap: .95rem; align-items: start; }
+  .room { border: 1px solid var(--line); background: var(--paper); border-radius: 1.35rem; padding: clamp(1rem, 2.6vw, 1.65rem); min-width: 0; overflow-wrap: anywhere; }
+  .room-wide, .rooms.single .room { grid-column: 1 / -1; }
+  .room .eyebrow { color: var(--accent); font-size: .73rem; }
+  .export-error { background: #fff0ed; border: 1px solid var(--accent); border-radius: 1rem; padding: 1rem 1.25rem; }
+  .export-error ul { padding-inline-start: 1.25rem; }
+  h2 { font-size: clamp(1.28rem, 3vw, 1.9rem); line-height: 1.1; margin: .25em 0 .35em; letter-spacing: -.045em; }
+  .summary { color: var(--muted); margin: 0 0 .95rem; font-size: .94rem; }
+  .entries { list-style: none; padding: 0; margin: 0; }
+  .entries li + li { border-top: 1px solid var(--line); }
+  .entry { padding: .65rem 0; }
+  .entry h3 { margin: 0; font-size: 1.02rem; line-height: 1.3; }
+  .entry p { margin: .25rem 0 0; white-space: pre-wrap; }
+  .entry .meta, .empty { color: var(--muted); font-size: .88rem; }
+  .pill { display: inline-block; color: var(--accent); background: #f9e7e6; padding: .13rem .5rem; border-radius: .6rem; font-size: .77rem; font-weight: 750; }
+  figure { margin: 0; padding: .5rem .7rem .75rem; background: var(--canvas); border: 1px solid var(--line); border-radius: 1rem; }
+  svg { display: block; width: min(100%, 25rem); height: auto; margin: auto; }
+  figure.is-empty svg { width: min(100%, 12rem); }
+  .rings, .spokes { fill: none; stroke: #bca99e; }
+  .axis-labels { fill: var(--ink); font-size: 10px; text-anchor: middle; font-weight: 650; }
+  .now { color: var(--accent); }
+  .follow-up { color: var(--follow-up); }
+  .series { fill: currentColor; stroke: currentColor; }
+  .series polygon { fill-opacity: .15; stroke-width: 2; }
+  figcaption { color: var(--muted); font-size: .83rem; margin-bottom: .5rem; }
+  summary { cursor: pointer; font-size: .85rem; font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; font-size: .82rem; }
+  th, td { padding: .28rem; text-align: left; border-bottom: 1px solid var(--line); }
+  footer { padding-block: 1.5rem 2.5rem; font-size: .85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">HOT GIRLS DONT WORK</p>
+    <h1>GETTINGHOTTER2027</h1>
+    <p class="lede">Your Life Hub. A little room for what matters and a place to put the rest.</p>
+    <p class="stamp" id="revision">Blank template · 2026 review / 2027 vision</p>
+  </header>
+  <main>
+    <div class="toolbar">
+      <p class="eyebrow">Your rooms</p>
+      <p class="count" id="room-count" role="status"></p>
+    </div>
+    <nav id="filters" aria-label="Filter Life Hub rooms"></nav>
+    <section id="export-error" class="export-error" role="alert" hidden>
+      <h2>Dashboard data could not be opened</h2>
+      <p>No personal data was displayed. Ask your private chat for a corrected export without sensitive information.</p>
+      <ul></ul>
+    </section>
+    <div id="rooms" class="rooms"></div>
+    <noscript><p>Enable JavaScript in a local browser to see the room filters and your saved data. Your Markdown master works without JavaScript.</p></noscript>
+  </main>
+  <footer>Private by design. Keep your filled files in your Context folder. This page works offline and doesn't sync or take actions.</footer>
+</div>
+<template id="wheel-template">
+  <figure>
+    <svg viewBox="0 0 360 266" role="img" aria-labelledby="wheel-title wheel-desc">
+      <title id="wheel-title">Ten-area Life Wheel</title>
+      <desc id="wheel-desc">Score from one at the center to ten at the outside. Exact values are listed below.</desc>
+      <g class="rings">
+          <polygon points="180,115.8 190.11,119.08 196.36,127.68 196.36,138.32 190.11,146.92 180,150.2 169.89,146.92 163.64,138.32 163.64,127.68 169.89,119.08"/>
+          <polygon points="180,98.6 200.22,105.17 212.72,122.37 212.72,143.63 200.22,160.83 180,167.4 159.78,160.83 147.28,143.63 147.28,122.37 159.78,105.17"/>
+          <polygon points="180,81.4 210.33,91.25 229.07,117.05 229.07,148.95 210.33,174.75 180,184.6 149.67,174.75 130.93,148.95 130.93,117.05 149.67,91.25"/>
+          <polygon points="180,64.2 220.44,77.34 245.43,111.74 245.43,154.26 220.44,188.66 180,201.8 139.56,188.66 114.57,154.26 114.57,111.74 139.56,77.34"/>
+          <polygon points="180,47 230.55,63.42 261.79,106.42 261.79,159.58 230.55,202.58 180,219 129.45,202.58 98.21,159.58 98.21,106.42 129.45,63.42"/>
+      </g>
+      <g class="spokes">
+          <line x1="180" y1="133" x2="180" y2="47"/>
+          <line x1="180" y1="133" x2="230.55" y2="63.42"/>
+          <line x1="180" y1="133" x2="261.79" y2="106.42"/>
+          <line x1="180" y1="133" x2="261.79" y2="159.58"/>
+          <line x1="180" y1="133" x2="230.55" y2="202.58"/>
+          <line x1="180" y1="133" x2="180" y2="219"/>
+          <line x1="180" y1="133" x2="129.45" y2="202.58"/>
+          <line x1="180" y1="133" x2="98.21" y2="159.58"/>
+          <line x1="180" y1="133" x2="98.21" y2="106.42"/>
+          <line x1="180" y1="133" x2="129.45" y2="63.42"/>
+      </g>
+      <g class="series now"></g>
+      <g class="series follow-up"></g>
+      <g class="axis-labels" aria-hidden="true">
+          <text x="180" y="30">Relationships</text>
+          <text x="242.31" y="50.24">Health</text>
+          <text x="280.81" y="103.24">Home</text>
+          <text x="280.81" y="168.76">Work</text>
+          <text x="242.31" y="221.76">Money</text>
+          <text x="180" y="242">Time</text>
+          <text x="117.69" y="221.76">Community</text>
+          <text x="79.19" y="168.76">Fun</text>
+          <text x="79.19" y="103.24">Growth</text>
+          <text x="117.69" y="50.24">Rest</text>
+      </g>
+    </svg>
+    <figcaption><b class="now">2026 baseline</b> · <b class="follow-up">Actual follow-up</b><br><span class="wheel-note"></span></figcaption>
+    <details>
+      <summary>See the ten scores</summary>
+      <table aria-label="Life Wheel scores">
+        <thead><tr><th scope="col">Life area</th><th scope="col">2026</th><th scope="col">Actual follow-up</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </details>
+  </figure>
+</template>
+<script type="application/json" id="hub-data">
+{
+  "revision": "",
+  "week": "",
+  "wheel": {"note": "", "now": [], "follow_up": []},
+  "rooms": {"vision": [], "weekly": [], "brain_dump": [], "people": [], "self_care": [], "money": [], "home_meals": [], "vault": []}
+}
+</script>
+<script>
+  "use strict";
+  const roomSpecs = [
+    ["vision", "Vision & 2027 Goals", "Review 2026, see the shape of your life and watch the Big Three move.", "Ask your chat to start the year interview or record your first Life Wheel score."],
+    ["weekly", "Weekly Plan", "Priorities, commitments, to-dos and draft schedule changes.", "Tell your chat one commitment that can't move this week."],
+    ["brain_dump", "Brain Dump Sorter", "What went where and what still needs a little clarity.", "Drop a messy list into your chat and ask it to sort each item."],
+    ["people", "People & Birthdays", "Dates, gifts and the people you mean to check in on.", "Ask your chat to keep a date, gift idea or follow-up on your radar."],
+    ["self_care", "Self-Care", "Rest, routines and care that belongs on the calendar too.", "Tell your chat about one routine or care task you want to make time for."],
+    ["money", "Money", "Spending notes, subscriptions and decisions to review.", "Ask your chat to note a subscription or spending check-in. Skip account details."],
+    ["home_meals", "Home & Meals", "Groceries, meals and all the little things that keep home going.", "Drop a grocery list, dinner plan or home errand into your chat."],
+    ["vault", "Vault", "Non-secret reference details only. Not a password manager.", "Tell your chat a non-secret detail you keep looking up, like an air filter size."]
+  ];
+  const axes = ["Relationships","Health & energy","Home","Work / career","Money","Time & load","Community","Travel & fun","Personal growth","Rest & pleasure"];
+  const rooms = document.getElementById("rooms");
+  const filters = document.getElementById("filters");
+  const counter = document.getElementById("room-count");
+  const fields = ["id", "title", "status", "detail", "meta"];
+  const sensitive = [
+    /(?<![0-9])[0-9]{3}-[0-9]{2}-[0-9]{4}(?![0-9])/,
+    /\b(?:password|passphrase|passcode|pwd|(?:api|access|auth|refresh|secret|client)[ _-]*(?:key|token|secret)|token)\b["']?\s*(?:[:=]|\bis\b)\s*["']?[^\s,;]+/i,
+    /\b(?:Bearer\s+[a-z0-9._~+/=-]{8,}|(?:gh[pousr]_|github_pat_|sk[-_]|xox[baprs]-|AIza|AKIA|eyJ)[a-z0-9._-]{12,})/i,
+    /-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----/i
+  ];
+
+  function hasSensitive(value) {
+    const text = value.normalize("NFKC");
+    if (sensitive.some(pattern => pattern.test(text))) return true;
+    for (const match of text.matchAll(/(?<![0-9])[0-9](?:[ -]?[0-9]){12,}/g)) {
+      const digits = match[0].replace(/[^0-9]/g, "");
+      if (digits.length < 13 || digits.length > 19) continue;
+      const total = [...digits].reverse().reduce((sum, char, index) => {
+        const value = Number(char) * (index % 2 ? 2 : 1);
+        return sum + (value > 9 ? value - 9 : value);
+      }, 0);
+      if (total % 10 === 0) return true;
+    }
+    return false;
+  }
+
+  function isObject(value) {
+    return value !== null && typeof value === "object" && !Array.isArray(value);
+  }
+
+  function hasKeys(value, keys) {
+    return isObject(value) && Object.keys(value).length === keys.length
+      && keys.every(key => Object.hasOwn(value, key));
+  }
+
+  function validate(data) {
+    if (!isObject(data)) return ["Export: expected a JSON object."];
+    const problems = [];
+    function checkText(value, where, required = false) {
+      if (typeof value !== "string" || (required && !value.trim())) {
+        problems.push(where + (required ? ": expected non-empty text." : ": expected text."));
+      } else if (hasSensitive(value)) {
+        problems.push(where + ": sensitive pattern blocked.");
+      }
+    }
+    if (!hasKeys(data, ["revision", "week", "wheel", "rooms"])) {
+      problems.push("Export: expected only revision, week, wheel and rooms.");
+    }
+    for (const key of ["revision", "week"]) checkText(data[key], "Export " + key);
+    if (!hasKeys(data.wheel, ["note", "now", "follow_up"])) {
+      problems.push("Life Wheel: expected note, now and follow_up.");
+    } else {
+      checkText(data.wheel.note, "Life Wheel note");
+      for (const key of ["now", "follow_up"]) {
+        const values = data.wheel[key];
+        if (!Array.isArray(values) || ![0, 10].includes(values.length) || values.some(
+          value => value !== null && (!Number.isInteger(value) || value < 1 || value > 10)
+        )) {
+          problems.push("Life Wheel " + key + ": expected no scores or ten slots with numbers 1–10 or null.");
+        }
+      }
+    }
+    const roomData = isObject(data.rooms) ? data.rooms : {};
+    if (Object.keys(roomData).some(key => !roomSpecs.some(spec => spec[0] === key))) {
+      problems.push("Rooms: unknown room ID present.");
+    }
+    for (const [key, title] of roomSpecs) {
+      const items = roomData[key];
+      const label = title + " (" + key + ")";
+      if (!Array.isArray(items)) {
+        problems.push(label + ": expected an item array.");
+        continue;
+      }
+      items.forEach((item, index) => {
+        const where = label + ", item " + (index + 1);
+        if (!hasKeys(item, fields)) {
+          problems.push(where + ": expected id, title, status, detail and meta.");
+          return;
+        }
+        for (const field of fields) checkText(item[field], where + " " + field, ["id", "title"].includes(field));
+      });
+    }
+    return problems;
+  }
+
+  function node(tag, text, className) {
+    const element = document.createElement(tag);
+    if (text) element.textContent = text;
+    if (className) element.className = className;
+    return element;
+  }
+
+  function scoreAt(series, index) {
+    const score = Array.isArray(series) ? series[index] : null;
+    return Number.isInteger(score) && score >= 1 && score <= 10 ? score : null;
+  }
+
+  function wheelPanel(data) {
+    const fragment = document.getElementById("wheel-template").content.cloneNode(true);
+    const svg = fragment.querySelector("svg");
+    const scores = [data.now, data.follow_up].map(series => axes.map((_, index) => scoreAt(series, index)));
+    for (const [index, series] of scores.entries()) {
+      const layer = svg.querySelector(index === 0 ? ".series.now" : ".series.follow-up");
+      const points = series.map((value, area) => {
+        if (value === null) return null;
+        const angle = (area - 2.5) * Math.PI / 5;
+        return [180 + Math.cos(angle) * 8.6 * value, 133 + Math.sin(angle) * 8.6 * value];
+      });
+      if (points.every(Boolean)) {
+        const polygon = document.createElementNS(svg.namespaceURI, "polygon");
+        polygon.setAttribute("points", points.map(point => point.join(",")).join(" "));
+        layer.append(polygon);
+      }
+      for (const point of points.filter(Boolean)) {
+        const dot = document.createElementNS(svg.namespaceURI, "circle");
+        dot.setAttribute("cx", point[0]);
+        dot.setAttribute("cy", point[1]);
+        dot.setAttribute("r", "3");
+        layer.append(dot);
+      }
+    }
+    const body = fragment.querySelector("tbody");
+    axes.forEach((area, index) => {
+      const row = node("tr");
+      const label = node("th", area);
+      label.scope = "row";
+      row.append(label, ...scores.map(series => node("td", String(series[index] ?? "—"))));
+      body.append(row);
+    });
+    const hasScores = scores.some(series => series.some(value => value !== null));
+    fragment.querySelector("figure").classList.toggle("is-empty", !hasScores);
+    const message = hasScores ? "Scores show only what you've recorded." : "No scores yet. A dash means not recorded.";
+    fragment.querySelector(".wheel-note").textContent = data.note || message;
+    return fragment;
+  }
+
+  function itemList(items, emptyPrompt) {
+    if (!items.length) return node("p", emptyPrompt, "empty");
+    const list = node("ul", null, "entries");
+    for (const item of items) {
+      const entry = node("li", null, "entry");
+      entry.append(node("h3", item.title));
+      if (item.status) {
+        const status = node("p");
+        status.append(node("span", item.status, "pill"));
+        entry.append(status);
+      }
+      if (item.detail) entry.append(node("p", item.detail));
+      const meta = [item.id, item.meta].filter(Boolean).join(" · ");
+      if (meta) entry.append(node("p", meta, "meta"));
+      list.append(entry);
+    }
+    return list;
+  }
+
+  function applyFilter(key) {
+    rooms.classList.toggle("single", key !== "all");
+    for (const button of filters.children) {
+      button.setAttribute("aria-pressed", String(button.dataset.key === key));
+    }
+    for (const room of rooms.children) {
+      room.hidden = key !== "all" && room.id !== key;
+    }
+    counter.textContent = key === "all" ? "8 rooms shown" : "1 room shown";
+  }
+
+  function buildHub(data) {
+    if (data.revision) document.getElementById("revision").textContent = data.revision;
+    else if (Object.values(data.rooms).every(items => !items.length)) {
+      rooms.closest(".wrap").classList.add("blank-hub");
+    }
+    for (const [index, [key, title, description, emptyPrompt]] of roomSpecs.entries()) {
+      const section = node("section", null, key === "vision" ? "room room-wide" : "room");
+      section.id = key;
+      section.setAttribute("aria-labelledby", key + "-title");
+      const heading = node("h2", title);
+      heading.id = key + "-title";
+      const label = "Room " + String(index + 1).padStart(2, "0");
+      const intro = key === "weekly" && data.week ? data.week + " · " + description : description;
+      section.append(node("p", label, "eyebrow"), heading, node("p", intro, "summary"));
+      const entries = itemList(data.rooms[key], emptyPrompt);
+      if (key === "vision") {
+        const content = node("div", null, "vision-content");
+        content.append(entries, wheelPanel(data.wheel));
+        section.append(content);
+      } else {
+        section.append(entries);
+      }
+      rooms.append(section);
+    }
+    for (const [key, title] of [["all", "All Rooms"], ...roomSpecs]) {
+      const button = node("button", title, "filter");
+      button.type = "button";
+      button.dataset.key = key;
+      button.setAttribute("aria-controls", "rooms");
+      button.addEventListener("click", () => applyFilter(key));
+      filters.append(button);
+    }
+    applyFilter("all");
+  }
+
+  function showErrors(problems) {
+    document.getElementById("revision").textContent = "Export needs a correction";
+    const banner = document.getElementById("export-error");
+    banner.querySelector("ul").append(...problems.map(problem => node("li", problem)));
+    banner.hidden = false;
+  }
+
+  try {
+    const data = JSON.parse(document.getElementById("hub-data").textContent);
+    const problems = validate(data);
+    if (problems.length) showErrors(problems);
+    else buildHub(data);
+  } catch {
+    showErrors(["Export: could not read the saved hub data."]);
+  }
+</script>
+</body>
+</html>
