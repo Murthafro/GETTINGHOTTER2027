@@ -32,11 +32,19 @@ HOT GIRLS DONT WORK · Private. Save as `life-hub-data.md` in your Context folde
 - Future Tuesday: morning, day, evening and three systems that make it possible:
 - Shortlist: meaning, ripple, clarity, control and capacity:
 
-| Goal ID | Confirmed outcome, baseline, finish line / date | Why and evidence | Lead actions / weekly signal & target | Drift trigger, fallback and review |
-| --- | --- | --- | --- | --- |
-| | | | | |
+**The Hot Girl Loop** · Copy once per candidate for the Big Three. Mark the goal confirmed only after the member completes all five steps and approves it.
 
-- For each active goal: first move in seven days, if–then plan and optional support:
+- Goal ID / draft or confirmed / confirmation date:
+1. **ASK FOR WHAT YOU WANT** — The want in my words and why it matters:
+2. **Map the plan** — Baseline, repeatable actions, timing, support and first move within seven days:
+3. **Define done** — Finish line and date, weekly signal, target and evidence:
+4. **Second opinion** — Agent or trusted peer, feedback, date and what I changed or kept:
+5. **Mistakes become rules** — Initial drift trigger, if–then fallback and review date:
+
+| Goal ID / date | Measured miss or obstacle and what it taught me | Proposed or approved if–then rule | Review date and result |
+| --- | --- | --- | --- |
+| | | | |
+
 - Vision cues and actions: environment, health, work and money, relationships:
 - Board placement, three feelings and Future-You voice note script:
 - Daily cue / quarterly listen / private archive plan:
@@ -52,7 +60,7 @@ HOT GIRLS DONT WORK · Private. Save as `life-hub-data.md` in your Context folde
 | | | | |
 
 - Sunday reset: inputs read or manual, fixed commitments, priority blocks, draft follow-ups:
-- Weekly signals: actual / target / evidence / drift action:
+- Weekly Loop review by goal ID: want still fits / next action / actual vs. target with evidence / second opinion if a change needs one / rule to test and review date:
 
 ## Brain Dump Sorter
 
