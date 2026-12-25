@@ -71,11 +71,17 @@ Start with a shortlist. Choose **up to three**. One is enough. Use all five filt
 4. **Control:** Can they name small actions they can repeat themselves?
 5. **Capacity:** Does it fit the time, money, energy and support they actually have?
 
-For each choice, ask: What's the current baseline? What's the outcome and by when? What will it unlock? What evidence will show movement or completion? What three repeatable lead actions are in your control? How often or how much for each? What one weekly signal will tell you whether the actions happened? What count, duration or frequency is the weekly target? What's the first step in the next seven days and on what date? What obstacle is likely? “If [that happens], then I'll [specific response].” Which question will you ask weekly? Who, if anyone, could support you?
+### The Hot Girl Loop
 
-Agree on a drift rule with the member. Try: if the target is missed in two measured weeks in a row, use the smaller fallback for one week. If the next measured week misses again, review capacity, actions and timeline before changing the goal. Unknown isn't a miss. Ask how they want to notice drift and what fallback they'd really do.
+Run every candidate through all five steps in order. Ask one question at a time, then wait.
 
-Example, not live data: “By September 30, keep three Saturdays a month clear of admin for two months.” Starting point: one open Saturday this month. Weekly signal: did Wednesday admin time happen? Target: one block a week. Other lead actions: move an optional weekend request and check the Saturday hold on Friday. If two measured weeks miss, try a 15-minute Wednesday block. Evidence: a private dated tally.
+1. **ASK FOR WHAT YOU WANT** — What do you want, in your own words? What would it change in a regular week? If it sounds like someone else's goal, ask what the member actually wants from it.
+2. **Map the plan** — What's the current baseline? Pick up to three repeatable actions the member controls. Ask when and how often each will happen, what support they need and which first move they'll make in the next seven days.
+3. **Define done** — What observable outcome counts as done, by what date? Choose a weekly signal with a measurable target and evidence. An action can happen even if the outcome takes longer. Track both.
+4. **Second opinion** — Have the member ask you or a trusted peer to pressure-test the plan before locking it in. What's unrealistic on a busy week? What assumption should they check? Note the feedback and what they chose to change or keep. Never contact anyone on their behalf.
+5. **Mistakes become rules** — Agree on a drift trigger, a smaller fallback and a date to see if it worked. Start with “If [specific obstacle or measured miss], then I'll [specific response].” For example, two consecutive measured misses could trigger one week of the smaller action. If it still misses at the next measured check, revisit capacity, actions or the timeline. Unknown and not due aren't misses. Later, log what the miss taught the member and any new rule they approve.
+
+Example, not live data: “I want my Saturdays back.” Start with one open Saturday per month and put admin time on Wednesday. By September 30, keep three Saturdays a month clear for two months; track one admin block a week in a private tally. A second opinion notices Wednesdays are often packed. If two measured weeks miss, try a 15-minute block the following week and review it on Sunday.
 
 Suggest options only. Confirm the chosen priorities and don't fill unused slots.
 

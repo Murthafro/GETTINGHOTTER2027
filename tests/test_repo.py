@@ -17,7 +17,8 @@ REQUIRED = {
     "tests/__init__.py", "tests/test_repo.py",
     "templates/01-year-design-interview.md", "templates/02-day-itinerary.md",
     "templates/03-life-hub-data.md", "templates/04-dashboard.html",
-    "templates/05-weekly-reset.md",
+    "templates/05-weekly-reset.md", "templates/06-holiday-interview.md",
+    "templates/07-hot-girl-loop.md",
 }
 ROOMS = [
     "Vision & 2027 Goals", "Weekly Plan", "Brain Dump Sorter", "People & Birthdays",
@@ -97,6 +98,25 @@ class RepoTests(unittest.TestCase):
         self.assertIn("8:00–8:15", morning)
         self.assertIn("12:10–12:20", morning)
         self.assertIn("82–90", sprint)
+
+    def test_hot_girl_loop_keeps_all_five_locked_steps_in_order(self):
+        expected = [
+            "ASK FOR WHAT YOU WANT", "Map the plan", "Define done",
+            "Second opinion", "Mistakes become rules",
+        ]
+        files = (
+            "01-year-design-interview.md", "03-life-hub-data.md",
+            "05-weekly-reset.md", "07-hot-girl-loop.md",
+        )
+        for filename in files:
+            with self.subTest(template=filename):
+                guide = (ROOT / "templates" / filename).read_text(encoding="utf-8")
+                self.assertIn("The Hot Girl Loop", guide)
+                loop = guide.split("The Hot Girl Loop", 1)[1].split("\n## ", 1)[0]
+                self.assertEqual(re.findall(r"^\d+\. \*\*(.+?)\*\*", loop, re.M), expected)
+
+    def test_release_avoids_excluded_framing(self):
+        self.assertEqual(audit(ROOT, ("de" + "lulu", "de" + "lusional"))[1], [])
 
     def test_origin_audit_accepts_release(self):
         self.assertEqual(audit(ROOT), (len(REQUIRED), []))
