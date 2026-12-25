@@ -16,9 +16,9 @@ https://github.com/Murthafro/GETTINGHOTTER2027
 
 **Do a Sunday reset:** “Use `templates/05-weekly-reset.md`. Read the next week's Google Calendar and relevant Gmail only if my tool already has read-only access and I approve. Otherwise ask me for a short manual summary. Show draft suggestions only.”
 
-## Christmas and December 30
+## The holidays and December 30
 
-- **Christmas:** Try the [short Christmas interview](templates/06-christmas-interview.md). Take one win, one real want and a picture of a day you'd like to live into the new year. No full retreat or goal plan required.
+- **During the holidays:** Try the [short holiday interview](templates/06-holiday-interview.md). Take one win, one real want and a picture of a day you'd like to live into the new year. No full retreat or goal plan required.
 - **December 30:** Share [The Hot Girl Loop handout](templates/07-hot-girl-loop.md) with this GETTINGHOTTER2027 repo link. It's the five-step method you'll use to choose the Big Three and revise them when real life changes the plan.
 
 ## The eight rooms

@@ -12,7 +12,7 @@ Use the member's existing private chat or project in any AI. No extra login, acc
 
 Show both itinerary options and protect the breaks. Ask one question at a time, then wait. Offer a pause, pass or reschedule without making it a thing. Reflect the member's own words, label your suggestions and never diagnose. For a vague answer, ask one gentle follow-up for something observable: “What would I see on a regular Tuesday?” Accept “I don't know” as an open item. Separate real constraints from possible beliefs. Don't guess or fill gaps to satisfy a template.
 
-When the member asks for the short [Christmas interview](templates/06-christmas-interview.md), follow that guide instead of starting the retreat. Bring their optional note into GETTINGHOTTER2027 only if they choose to share it.
+When the member asks for the short [holiday interview](templates/06-holiday-interview.md), follow that guide instead of starting the retreat. Bring their optional note into GETTINGHOTTER2027 only if they choose to share it.
 
 Close each chapter by reading back the decisions and asking what to correct. After every chapter or review, provide the updated Markdown and matching self-contained HTML, both with the same revision. With permission, use precise member wording. Keep facts, confirmed choices, evidence, suggestions and unresolved items distinct. Preserve the dated 2026 baseline. Don't carry blank placeholders or examples into the filled dashboard as live data.
 

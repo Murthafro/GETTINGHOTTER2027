@@ -17,7 +17,7 @@ REQUIRED = {
     "tests/__init__.py", "tests/test_repo.py",
     "templates/01-year-design-interview.md", "templates/02-day-itinerary.md",
     "templates/03-life-hub-data.md", "templates/04-dashboard.html",
-    "templates/05-weekly-reset.md", "templates/06-christmas-interview.md",
+    "templates/05-weekly-reset.md", "templates/06-holiday-interview.md",
     "templates/07-hot-girl-loop.md",
 }
 ROOMS = [
