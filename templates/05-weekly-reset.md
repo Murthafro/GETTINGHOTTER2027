@@ -37,7 +37,7 @@ Please separate fixed commitments from all suggested blocks and replies.
 2. **Map the plan** — What is the next action, and what can make room for it?
 3. **Define done** — Record actual vs. target with evidence. Mark “unknown” when there's no data or “not due” when no action was expected.
 4. **Second opinion** — If the plan needs a change, ask your AI or a trusted peer to pressure-test it before committing. Log the feedback and the member's decision. Otherwise mark “no change to review.”
-5. **Mistakes become rules** — Check the agreed drift trigger. If it fired, record what happened and propose one if–then fallback, with a review date. If the next measured week still misses, revisit capacity, actions or timeline. Missing data isn't a missed target.
+5. **Mistakes become rules** — Check the agreed drift trigger. If it fired, record what happened, propose trying the member's agreed if–then fallback first and set a date to review how it worked. Only propose broader changes to capacity, actions or timeline after testing the fallback or if the member asks. Missing data isn't a missed target.
 
 Ask one question at a time when you need a decision. Read back unchanged steps instead of making the member repeat them. Preserve the previous rule and confirm a new one before applying it.
 
