@@ -115,6 +115,17 @@ class RepoTests(unittest.TestCase):
                 loop = guide.split("The Hot Girl Loop", 1)[1].split("\n## ", 1)[0]
                 self.assertEqual(re.findall(r"^\d+\. \*\*(.+?)\*\*", loop, re.M), expected)
 
+    def test_holiday_brief_routes_to_a_private_build_and_reset(self):
+        for filename in ("README.md", "AGENTS.md"):
+            entry = (ROOT / filename).read_text(encoding="utf-8")
+            self.assertIn("One-Page 2027 Brief", entry)
+            self.assertIn("templates/07-hot-girl-loop.md", entry)
+        loop = (ROOT / "templates/07-hot-girl-loop.md").read_text(encoding="utf-8")
+        self.assertIn("Don't restart the interview", loop)
+        self.assertIn("first 24-hour move", loop)
+        self.assertRegex(loop, r"wait for explicit approval.*produce the actual draft.*evidence per line")
+        self.assertIn("05-weekly-reset.md", loop)
+
     def test_release_avoids_excluded_framing(self):
         self.assertEqual(audit(ROOT, ("de" + "lulu", "de" + "lusional"))[1], [])
 
