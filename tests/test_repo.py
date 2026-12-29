@@ -139,6 +139,7 @@ class RepoTests(unittest.TestCase):
                            if line.startswith(">"))
         for field in ("[day]", "[time]", "[time zone]", "[goal]", "[week dates]", "[action]"):
             self.assertIn(field, prompt)
+        self.assertIn("On Sunday, prefer the upcoming week", prompt)
         self.assertIn("missing or out of date", prompt)
         weekly = (ROOT / "templates/03-life-hub-data.md").read_text().split("## Weekly Plan")[1]
         self.assertIn("Weekly mantra", weekly.split("\n## ", 1)[0])
