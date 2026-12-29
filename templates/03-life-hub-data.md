@@ -41,6 +41,9 @@ HOT GIRLS DONT WORK · Private. Save as `life-hub-data.md` in your Context folde
 4. **Second opinion** — Agent or trusted peer, feedback, date and what I changed or kept:
 5. **Mistakes become rules** — Initial drift trigger, if–then fallback and review date:
 
+- Holiday handoff: source date, 2026 wins and drains, original 24-hour move and status:
+- First deliverable: private reference, plan and checklist approval, checks and evidence, open blockers, review fixes and retests:
+
 | Goal ID / date | Measured miss or obstacle and what it taught me | Proposed or approved if–then rule | Review date and result |
 | --- | --- | --- | --- |
 | | | | |

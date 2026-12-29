@@ -4,6 +4,14 @@ Your private Life Hub and 2027 planning retreat from **HOT GIRLS DONT WORK**. St
 
 https://github.com/Murthafro/GETTINGHOTTER2027
 
+## Here for The Hot Girl Loop?
+
+Stay in your private Holiday interview chat or paste your **One-Page 2027 Brief** into a new private chat with the repo link. A partial note works too. You don't need to do the retreat first.
+
+> Read AGENTS.md and follow the [December 30 handoff](templates/07-hot-girl-loop.md). Use the answers I've shared. Don't restart the interview. Read back my 2026 wins and what I want to change. Help me pick one priority, then make the first useful piece of work once I approve the plan and tests. Give me the work, the proof and a Sunday check-in. Ask one question at a time.
+
+## Want the full retreat?
+
 1. Paste the link into a private chat or project in whichever AI you already use: Muse, Devin, Grok Bot, Claude or ChatGPT. No extra account, clone, download or code is required to get started.
 2. Copy a prompt below. If your AI can't open the repo, open the files on GitHub and paste the relevant text in private. Attach only the Context files you want it to read.
 3. Take the half-day retreat or 90-minute sprint. Answer a question at a time. Pause, pass or pick it back up whenever.
@@ -19,7 +27,7 @@ https://github.com/Murthafro/GETTINGHOTTER2027
 ## The holidays and December 30
 
 - **During the holidays:** Try the [short holiday interview](templates/06-holiday-interview.md). Take one win, one real want and a picture of a day you'd like to live into the new year. No full retreat or goal plan required.
-- **December 30:** Share [The Hot Girl Loop handout](templates/07-hot-girl-loop.md) with this GETTINGHOTTER2027 repo link. It's the five-step method you'll use to choose the Big Three and revise them when real life changes the plan.
+- **December 30:** Bring your brief or short note to [The Hot Girl Loop](templates/07-hot-girl-loop.md). Keep the finished work private.
 
 ## The eight rooms
 
