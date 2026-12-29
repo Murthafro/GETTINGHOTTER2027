@@ -10,6 +10,16 @@ Stay in your private Holiday interview chat or paste your **One-Page 2027 Brief*
 
 > Read AGENTS.md and follow the [December 30 handoff](templates/07-hot-girl-loop.md). Use the answers I've shared. Don't restart the interview. Read back my 2026 wins and what I want to change. Help me pick one priority, then make the first useful piece of work once I approve the plan and tests. Give me the work, the proof and a Sunday check-in. Ask one question at a time.
 
+## Want a weekly mantra?
+
+Once you've picked your big goal and this week's move, try this in your private chat:
+
+> Give me one line I'll actually say when it's time to make my move. Show me the [weekly mantra](templates/05-weekly-reset.md#weekly-mantra) and help me set up a private weekly notification on this platform. Let me approve it first.
+
+Going for two free evenings a week? **“My evening gets a yes before another meeting does.”** This week: pick two nights before you answer Monday's invitations.
+
+It's off by default. You turn on one recurring task in your AI if it supports private notifications. Otherwise ask “What's my mantra this week?” at your Sunday reset. Neither this repo nor the offline dashboard sends anything.
+
 ## Want the full retreat?
 
 1. Paste the link into a private chat or project in whichever AI you already use: Muse, Devin, Grok Bot, Claude or ChatGPT. No extra account, clone, download or code is required to get started.
