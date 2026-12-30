@@ -26,6 +26,8 @@ Read back the work already done at each move instead of asking again. Start with
 
 **A small example:** “I want two evenings back.” Start with one open evening a week and choose two to protect on Sunday. By March 31, keep two open each week for a month. Count the evenings you actually kept. Ask what happens on a travel week. If you miss twice in a row, try protecting one evening and review the rule next Sunday.
 
+After confirmation, offer the optional [weekly mantra](05-weekly-reset.md#weekly-mantra) for that goal and first move. Keep it separate from the five moves and any build approval.
+
 ## Make something they can use
 
 For a requested build only. If the member declines or defers the draft, continue with a second opinion on the plan and finish the Loop without it.

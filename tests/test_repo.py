@@ -126,6 +126,24 @@ class RepoTests(unittest.TestCase):
         self.assertRegex(loop, r"wait for explicit approval.*produce the actual draft.*evidence per line")
         self.assertIn("05-weekly-reset.md", loop)
 
+    def test_weekly_mantra_routes_to_private_opt_in(self):
+        for filename in ("README.md", "AGENTS.md", "templates/07-hot-girl-loop.md"):
+            with self.subTest(entry=filename):
+                self.assertIn("05-weekly-reset.md#weekly-mantra", (ROOT / filename).read_text())
+        reset = (ROOT / "templates/05-weekly-reset.md").read_text()
+        guide = reset.split("## Weekly mantra\n", 1)[1].split("\n## ", 1)[0]
+        for phrase in ("off by default", "explicit opt-in", "private notifications",
+                       "no promise of a future push", "disable the task"):
+            self.assertIn(phrase, guide)
+        prompt = "\n".join(line for line in guide.split("### Private task to copy")[1].splitlines()
+                           if line.startswith(">"))
+        for field in ("[day]", "[time]", "[time zone]", "[goal]", "[week dates]", "[action]"):
+            self.assertIn(field, prompt)
+        self.assertIn("On Sunday, prefer the upcoming week", prompt)
+        self.assertIn("missing or out of date", prompt)
+        weekly = (ROOT / "templates/03-life-hub-data.md").read_text().split("## Weekly Plan")[1]
+        self.assertIn("Weekly mantra", weekly.split("\n## ", 1)[0])
+
     def test_release_avoids_excluded_framing(self):
         self.assertEqual(audit(ROOT, ("de" + "lulu", "de" + "lusional"))[1], [])
 

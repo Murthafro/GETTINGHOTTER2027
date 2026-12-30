@@ -65,6 +65,9 @@ HOT GIRLS DONT WORK · Private. Save as `life-hub-data.md` in your Context folde
 - Sunday reset: inputs read or manual, fixed commitments, priority blocks, draft follow-ups:
 - Weekly Loop review by goal ID: want still fits / next action / actual vs. target with evidence / second opinion if a change needs one / rule to test and review date:
 
+- Weekly mantra (optional): goal ID / week and move / line / when to use it / what helped:
+- Delivery choice: off by default / manual or private platform / day, local time and time zone / approval date / last known task status and next run:
+
 ## Brain Dump Sorter
 
 | Date | Item ID | Destination room or unresolved note | Status / clarification |
